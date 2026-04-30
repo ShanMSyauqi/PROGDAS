@@ -1,19 +1,19 @@
 #include <stdio.h>
 
 float jumlah(x, y){
-  return ;
+  return x + y ;
 }
 
 float kurang(x, y){
-  return ;
+  return x - y;
 }
 
 float kali(x, y){
-  return ;
+  return x * y;
 }
 
 float bagi(x, y){
-  return ;
+  return x / y;
 }
 
 int main(){
